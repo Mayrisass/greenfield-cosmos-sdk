@@ -201,3 +201,5 @@ retract (
 	// do not use
 	v0.43.0
 )
+
+replace golang.org/x/crypto v0.21.0 => patch.socket.dev/gopatch/a9eeae29-497e-4c8d-a6e5-eb0a11799bb7 v0.21.0-socketpatch.1
